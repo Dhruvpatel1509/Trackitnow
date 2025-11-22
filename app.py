@@ -9,9 +9,7 @@ from utils import get_tasks_for_date, create_task, update_task_status, delete_ta
 st.set_page_config(page_title="Trackit", page_icon="✅", layout="wide")
 
 # Initialize DB
-if 'db_initialized' not in st.session_state:
-    init_db()
-    st.session_state['db_initialized'] = True
+init_db()
 
 # --- Sidebar ---
 st.sidebar.title("📅 Navigation")
